@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HIRONO BLIND BOX - The Aesthetic Collection</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="hirono.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid px-5 py-3">
+            <a class="navbar-brand hirono-logo" href="#">Hirono</a>
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#features">FEATURES</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#why-buy">WHY MUST BUY</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#preorder">PRE-ORDER</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">CONTACT</a>
+                    </li>
+                </ul>
+            </div>
+            <i class="fa-solid fa-magnifying-glass search-icon"></i>
+        </div>
+    </nav>
+
+    <section id="hero" class="container-fluid hero-section d-flex align-items-center">
+        <div class="row w-100">
+            <div class="col-lg-6 d-flex flex-column justify-content-center text-content px-5">
+                <h2 class="brand-text">POP MART</h2>
+                <h1 class="product-title">HIRONO<br>Echo</h1>
+                <p class="tagline">UNLOCK YOUR EMOTIONS</p>
+                <p class="description">
+                    Explore Hirono's latest collection, "Echo." Each blind box brings a profound emotional surprise and a unique aesthetic design. Add unexpected uniqueness to your collection.
+                </p>
+
+                <div class="d-flex align-items-center mt-4">
+                    <span class="price">Rp 199.000</span>
+                    <button id="preorderBtn" class="btn pre-order-btn ms-4" data-bs-toggle="modal" data-bs-target="#preOrderModal">
+                        PRE-ORDER NOW
+                    </button>
+                </div>
+            </div>
+
+            <div class="col-lg-6 image-content d-flex justify-content-center align-items-center">
+                <div class="hirono-visual-placeholder">
+                    <img src="Genuine_Hirono_Echo_Series_Blind_Box_Confirmed_Figure_Sealed_Gift__new-removebg-preview.png" alt="Hirono Echo Visual" class="hirono-visual img-fluid">
+                    <p class="text-center">
+                        
+                    </p>
+                    <div class="watch-preview">
+                        <i class="fa-regular fa-circle-play me-2"></i> WATCH PREVIEW
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="why-buy" class="container py-5">
+        <div class="row align-items-center">
+            <div class="col-lg-5 mb-4 mb-lg-0">
+                <h2 class="section-title mb-3 text-start">WHY MUST COLLECT HIRONO?</h2>
+                <p class="lead" style="color: #69544c;">
+                    More than just a collectible, it's an emotional investment. Hirono offers compelling design, premium quality, and ever-increasing collector value.
+                </p>
+                <a href="#preorder" class="btn pre-order-btn mt-3">PRE-ORDER NOW</a>
+            </div>
+
+            <div class="col-lg-6 offset-lg-1">
+                <div class="feature-stack">
+                    <div class="feature-card p-4 mb-3 d-flex align-items-start">
+                        <i class="fa-solid fa-palette fa-2x me-4 mt-1"></i>
+                        <div>
+                            <h3 class="feature-title text-start">DEEP AESTHETICS</h3>
+                            <p class="text-start mb-0">Artistic design and a unique emotional color palette, perfect for desk decoration or aesthetic display.</p>
+                        </div>
+                    </div>
+                    <div class="feature-card p-4 mb-3 d-flex align-items-start">
+                        <i class="fa-solid fa-wand-magic-sparkles fa-2x me-4 mt-1"></i>
+                        <div>
+                            <h3 class="feature-title text-start">LIMITED EDITION DROP</h3>
+                            <p class="text-start mb-0">Each series is released in limited quantities. Get yours before it becomes a rare collectible that's hard to find.</p>
+                        </div>
+                    </div>
+                    <div class="feature-card p-4 d-flex align-items-start">
+                        <i class="fa-solid fa-box-open fa-2x me-4 mt-1"></i>
+                        <div>
+                            <h3 class="feature-title text-start">EMOTIONAL SURPRISE</h3>
+                            <p class="text-start mb-0">Experience the thrill of the blind box! Discover rare secret figures that express different emotional sides of Hirono.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="preorder" class="container-fluid py-5 pre-order-section-bg">
+        <div class="container">
+            <h2 class="section-title mb-4 text-center">JOIN THE WAITLIST</h2>
+            <div class="row justify-content-center">
+                
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <form id="preorderForm" class="p-4 preorder-form-split">
+                        <p class="text-center lead-small">Secure your slot now to get the latest Hirono series at a special price!</p>
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Full Name" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control" placeholder="Active Email" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="tel" class="form-control" placeholder="WhatsApp Number" required>
+                        </div>
+                        <button type="submit" class="btn pre-order-btn w-100">SUBMIT PRE-ORDER FORM</button>
+                    </form>
+                </div>
+
+                <div class="col-lg-4 d-flex flex-column justify-content-center summary-card p-4">
+                    <h4 class="summary-title">HIRONO: Echo</h4>
+                    <ul class="list-unstyled summary-list">
+                        <li><i class="fa-solid fa-check me-2"></i> Exclusive Early Access</li>
+                        <li><i class="fa-solid fa-check me-2"></i> Pre-Order Price (Discounted)</li>
+                        <li><i class="fa-solid fa-check me-2"></i> Higher *Secret Item* Guarantee</li>
+                    </ul>
+                    <hr class="summary-hr">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <p class="mb-0 fw-bold">TOTAL:</p>
+                        <span class="price-summary">Rp 199.000</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container py-5 contact-section-minimal">
+        <div class="row justify-content-center text-center">
+            <div class="col-lg-8">
+                <h2 class="section-title mb-4">CONNECT WITH US</h2>
+                <p class="lead mb-4" style="color: #69544c;">
+                    Have questions about the latest series or want to share your collection? Contact us or follow us on social media!
+                </p>
+                
+                <div class="contact-detail mb-4">
+                    <a href="mailto:hirono.support@popmart.com" class="contact-link">
+                        <i class="fa-solid fa-envelope me-2"></i> hirono.support@popmart.com
+                    </a>
+                </div>
+
+                <div class="social-links">
+                    <a href="#" class="social-icon"><i class="fa-brands fa-instagram fa-2x"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-tiktok fa-2x"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-x-twitter fa-2x"></i></a>
+                </div>
+            </div>
+        </div>
+        <p class="mt-5 text-center footer-text">© 2025 Hirono x Pop Mart. All Rights Reserved.</p>
+    </section>
+
+    <div class="modal fade" id="preOrderModal" tabindex="-1" aria-labelledby="preOrderModalLabel" aria-hidden="true">
+        </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="hirono.js"></script>
+</body>
+</html>
